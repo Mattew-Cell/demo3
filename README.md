@@ -1,0 +1,1 @@
+Manuel Blum (1995): Premiato per i suoi contributi fondanti alla teoria della complessità computazionale e alle sue applicazioni nella crittografia e nel controllo dei programmi. È celebre per aver ideato algoritmi che permettono di scambiare segreti in modo sicuro, rendendo possibile l'e-commerce e la sicurezza digitale che usiamo oggi.
